@@ -1,0 +1,27 @@
+# Visual Studio / VS Code
+.vscode/
+.vs/
+
+# .NET
+**/bin/
+**/obj/
+
+# Resultados de pruebas
+TestResults/
+*.trx
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+
+# Variables de entorno
+.env
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
